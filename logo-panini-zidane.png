@@ -1,0 +1,32 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#1a1721"/>
+  
+  <!-- Golden ring -->
+  <circle cx="100" cy="100" r="85" fill="none" stroke="url(#goldGrad)" stroke-width="4"/>
+  
+  <!-- Panini shape -->
+  <ellipse cx="100" cy="100" rx="60" ry="25" fill="#D2691E"/>
+  <ellipse cx="100" cy="95" rx="60" ry="23" fill="#F4A460"/>
+  
+  <!-- Grill marks -->
+  <line x1="50" y1="95" x2="150" y2="95" stroke="#8B4513" stroke-width="2"/>
+  <line x1="55" y1="85" x2="145" y2="85" stroke="#8B4513" stroke-width="1.5"/>
+  <line x1="55" y1="105" x2="145" y2="105" stroke="#8B4513" stroke-width="1.5"/>
+  
+  <!-- Letter Z -->
+  <text x="100" y="120" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="url(#goldGrad)" text-anchor="middle">Z</text>
+  
+  <!-- Decorative stars -->
+  <text x="40" y="50" font-size="20" fill="#FFD700">⭐</text>
+  <text x="150" y="50" font-size="20" fill="#FFD700">⭐</text>
+  <text x="40" y="160" font-size="20" fill="#FFD700">⭐</text>
+  <text x="150" y="160" font-size="20" fill="#FFD700">⭐</text>
+</svg>
